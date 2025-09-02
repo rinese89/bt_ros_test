@@ -1,0 +1,9 @@
+<root BTCPP_format="4" >
+    <BehaviorTree ID="MainTree">
+       <Sequence name="root_sequence">
+           <CheckBattery   name="check_battery"/>
+           <PublishMessage name="pub_1"/>
+           <PublishMessage name="pub_2"/>
+       </Sequence>
+    </BehaviorTree>
+</root>
